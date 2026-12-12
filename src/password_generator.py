@@ -35,7 +35,6 @@ def generate_password(length: int, characters: str) -> str:
 
 
 def main() -> None:
-
     print("=" * 40)
     print("       PASSWORD GENERATOR")
     print("=" * 40)
