@@ -1,4 +1,4 @@
-# Bela File Organize
+# password generator
 
 A small interactive password generator written in Python.
 
